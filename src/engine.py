@@ -7,7 +7,7 @@ from dataclasses import dataclass,field
 T=18                                       # толщина плиты
 W0='ЛДСП 18 белая 0101 PE';W3='ЛДСП 18 белая 0101 PE влагостойкая';BE='ЛДСП 18 U119 Jasny Beż';OK_='ЛДСП 18 K003 Dąb Craft Złoty'
 HW='ЛХДФ 3 белая';HO='ЛХДФ 3 K003 Dąb Craft Złoty';W10='ЛДСП 10 белая';GL='Рамка алюминиевая чёрная со стеклом (заказная)';ST='Столешница Egger F186, 38 мм'
-EDGE={W0:.8,W3:.8,BE:1.0,OK_:.8}
+EDGE={W0:.8,W3:.8,BE:.8,OK_:.8}
 @dataclass
 class Pt:
     cab:str;name:str;mat:str;kind:str;w:float;h:float;x:float;y:float;z:float;t:float=T
