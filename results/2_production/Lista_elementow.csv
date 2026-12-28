@@ -1,38 +1,38 @@
 ﻿Kod;Nazwa;Название;Materiał;Sztuk;Szer. gotowa;Wys. gotowa;Grubość;Szer. cięcia;Wys. cięcia;Okleina lewa;Okleina prawa;Okleina dół;Okleina góra;Plik DXF;Uwagi
 T1-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;569;2380;18;568,2;2378,4;0,8;;0,8;0,8;T1-01.dxf;
-T1-02;Bok prawy (widoczny);Бок правый (видимый);Płyta wiórowa 18 U119 Jasny Beż;1;569;2380;18;567;2378;1;1;1;1;T1-02.dxf;
+T1-02;Bok prawy (widoczny);Бок правый (видимый);Płyta wiórowa 18 U119 Jasny Beż;1;569;2380;18;567,4;2378,4;0,8;0,8;0,8;0,8;T1-02.dxf;
 T1-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;564;519;18;564;518,2;;;0,8;;T1-03.dxf;z tyłu kanał wentylacyjny 50
 T1-04;Półka nad lodówką;Полка над холодильником;Płyta wiórowa 18 biała 0101 PE;1;564;519;18;564;518,2;;;0,8;;T1-04.dxf;z tyłu kanał wentylacyjny 50
 T1-05;Wieniec górny;Крышка;Płyta wiórowa 18 biała 0101 PE;1;564;519;18;564;518,2;;;0,8;;T1-05.dxf;z tyłu kanał wentylacyjny 50
 T1-06;Trawers tylny;Царга задняя;Płyta wiórowa 18 biała 0101 PE;2;564;100;18;564;98,4;;;0,8;0,8;T1-06.dxf;
 T1-07;Plecy nadstawki;Задняя стенка антресоли;HDF 3 biała;1;560;400;3;560;400;;;;;T1-07.dxf;
-T1-08;Front dolny;Фасад нижний;Płyta wiórowa 18 U119 Jasny Beż;1;597;722;18;595;720;1;1;1;1;T1-08.dxf;linię podziału sprawdzić z drzwiami lodówki
-T1-09;Front górny;Фасад верхний;Płyta wiórowa 18 U119 Jasny Beż;1;597;1272;18;595;1270;1;1;1;1;T1-09.dxf;linię podziału sprawdzić z drzwiami lodówki
-T1-10;Front nadstawki lewy;Фасад антресоли левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;377;18;295;375;1;1;1;1;T1-10.dxf;
-T1-11;Front nadstawki prawy;Фасад антресоли правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;377;18;295;375;1;1;1;1;T1-11.dxf;
-D1-01;Front zmywarki;Фасад посудомойки;Płyta wiórowa 18 U119 Jasny Beż;1;597;722;18;595;720;1;1;1;1;D1-01.dxf;mocowanie wiercić według szablonu Bosch
+T1-08;Front dolny;Фасад нижний;Płyta wiórowa 18 U119 Jasny Beż;1;597;722;18;595,4;720,4;0,8;0,8;0,8;0,8;T1-08.dxf;linię podziału sprawdzić z drzwiami lodówki
+T1-09;Front górny;Фасад верхний;Płyta wiórowa 18 U119 Jasny Beż;1;597;1272;18;595,4;1270,4;0,8;0,8;0,8;0,8;T1-09.dxf;linię podziału sprawdzić z drzwiami lodówki
+T1-10;Front nadstawki lewy;Фасад антресоли левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;377;18;295,4;375,4;0,8;0,8;0,8;0,8;T1-10.dxf;
+T1-11;Front nadstawki prawy;Фасад антресоли правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;377;18;295,4;375,4;0,8;0,8;0,8;0,8;T1-11.dxf;
+D1-01;Front zmywarki;Фасад посудомойки;Płyta wiórowa 18 U119 Jasny Beż;1;597;722;18;595,4;720,4;0,8;0,8;0,8;0,8;D1-01.dxf;mocowanie wiercić według szablonu Bosch
 D2-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;569;752;18;568,2;750,4;0,8;;0,8;0,8;D2-01.dxf;
 D2-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;569;752;18;568,2;750,4;;0,8;0,8;0,8;D2-02.dxf;
 D2-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;164;569;18;164;568,2;;;0,8;;D2-03.dxf;
 D2-04;Wieniec górny;Крышка;Płyta wiórowa 18 biała 0101 PE;1;164;544;18;164;543,2;;;0,8;;D2-04.dxf;
 D2-05;Plecy;Задняя стенка;HDF 3 biała;1;196;748;3;196;748;;;;;D2-05.dxf;
-D2-06;Front cargo;Фасад карго;Płyta wiórowa 18 U119 Jasny Beż;1;197;722;18;195;720;1;1;1;1;D2-06.dxf;mocowanie według instrukcji cargo VIBO
+D2-06;Front cargo;Фасад карго;Płyta wiórowa 18 U119 Jasny Beż;1;197;722;18;195,4;720,4;0,8;0,8;0,8;0,8;D2-06.dxf;mocowanie według instrukcji cargo VIBO
 D3-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE wilgocioodporna;1;569;752;18;568,2;750,4;0,8;;0,8;0,8;D3-01.dxf;
 D3-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE wilgocioodporna;1;569;752;18;568,2;750,4;;0,8;0,8;0,8;D3-02.dxf;
 D3-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE wilgocioodporna;1;564;569;18;564;568,2;;;0,8;;D3-03.dxf;
 D3-04;Trawers tylny pionowy;Царга задняя на ребро;Płyta wiórowa 18 biała 0101 PE wilgocioodporna;1;564;100;18;564;98,4;;;0,8;0,8;D3-04.dxf;
 D3-05;Trawers przedni pionowy;Царга передняя на ребро;Płyta wiórowa 18 biała 0101 PE wilgocioodporna;1;564;72;18;564;70,4;;;0,8;0,8;D3-05.dxf;
 D3-06;Trawers tylny dolny;Царга задняя нижняя;Płyta wiórowa 18 biała 0101 PE wilgocioodporna;1;564;100;18;564;98,4;;;0,8;0,8;D3-06.dxf;
-D3-07;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;722;18;295;720;1;1;1;1;D3-07.dxf;
-D3-08;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;722;18;295;720;1;1;1;1;D3-08.dxf;
+D3-07;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;722;18;295,4;720,4;0,8;0,8;0,8;0,8;D3-07.dxf;
+D3-08;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;722;18;295,4;720,4;0,8;0,8;0,8;0,8;D3-08.dxf;
 D4-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;569;752;18;568,2;750,4;0,8;;0,8;0,8;D4-01.dxf;
 D4-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;569;752;18;568,2;750,4;;0,8;0,8;0,8;D4-02.dxf;
 D4-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;764;569;18;764;568,2;;;0,8;;D4-03.dxf;
 D4-04;Trawers górny przedni;Царга верхняя передняя;Płyta wiórowa 18 biała 0101 PE;1;764;100;18;764;99,2;;;0,8;;D4-04.dxf;
 D4-05;Trawers górny tylny;Царга верхняя задняя;Płyta wiórowa 18 biała 0101 PE;1;764;100;18;764;99,2;;;0,8;;D4-05.dxf;
 D4-06;Plecy;Задняя стенка;HDF 3 biała;1;796;748;3;796;748;;;;;D4-06.dxf;
-D4-07;Front dolny;Фасад нижний;Płyta wiórowa 18 U119 Jasny Beż;1;797;346;18;795;344;1;1;1;1;D4-07.dxf;do szuflady od środka, trasować na miejscu
-D4-08;Front górny;Фасад верхний;Płyta wiórowa 18 U119 Jasny Beż;1;797;346;18;795;344;1;1;1;1;D4-08.dxf;do szuflady od środka, trasować na miejscu
+D4-07;Front dolny;Фасад нижний;Płyta wiórowa 18 U119 Jasny Beż;1;797;346;18;795,4;344,4;0,8;0,8;0,8;0,8;D4-07.dxf;do szuflady od środka, trasować na miejscu
+D4-08;Front górny;Фасад верхний;Płyta wiórowa 18 U119 Jasny Beż;1;797;346;18;795,4;344,4;0,8;0,8;0,8;0,8;D4-08.dxf;do szuflady od środka, trasować na miejscu
 D4-09;Szuflada dolna: bok lewy;Ящик нижний: бок левый;Płyta wiórowa 18 biała 0101 PE;1;500;240;18;500;239,2;;;;0,8;D4-09.dxf;
 D4-10;Szuflada dolna: bok prawy;Ящик нижний: бок правый;Płyta wiórowa 18 biała 0101 PE;1;500;240;18;500;239,2;;;;0,8;D4-10.dxf;
 D4-11;Szuflada dolna: przód;Ящик нижний: перед;Płyta wiórowa 18 biała 0101 PE;1;702;240;18;702;239,2;;;;0,8;D4-11.dxf;
@@ -53,29 +53,29 @@ D5-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;569;752;
 D5-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;564;569;18;564;568,2;;;0,8;;D5-03.dxf;okleina z przodu w kolorze frontu U119
 D5-04;Trawers tylny pionowy;Царга задняя на ребро;Płyta wiórowa 18 biała 0101 PE;1;564;100;18;564;98,4;;;0,8;0,8;D5-04.dxf;
 D5-05;Trawers nad piekarnikiem;Царга над духовкой;Płyta wiórowa 18 biała 0101 PE;1;564;100;18;564;99,2;;;0,8;;D5-05.dxf;
-D5-06;Listwa nad piekarnikiem;Планка над духовкой;Płyta wiórowa 18 U119 Jasny Beż;1;597;101;18;595;99;1;1;1;1;D5-06.dxf;mocować od środka do trawersu
+D5-06;Listwa nad piekarnikiem;Планка над духовкой;Płyta wiórowa 18 U119 Jasny Beż;1;597;101;18;595,4;99,4;0,8;0,8;0,8;0,8;D5-06.dxf;mocować od środka do trawersu
 D6-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;569;752;18;568,2;750,4;0,8;;0,8;0,8;D6-01.dxf;
 D6-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;569;752;18;568,2;750,4;;0,8;0,8;0,8;D6-02.dxf;
 D6-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;164;569;18;164;568,2;;;0,8;;D6-03.dxf;
 D6-04;Wieniec górny;Крышка;Płyta wiórowa 18 biała 0101 PE;1;164;544;18;164;543,2;;;0,8;;D6-04.dxf;
 D6-05;Plecy;Задняя стенка;HDF 3 biała;1;196;748;3;196;748;;;;;D6-05.dxf;
 D6-06;Półka ruchoma;Полка съёмная;Płyta wiórowa 18 biała 0101 PE;1;162;549;18;162;548,2;;;0,8;;D6-06.dxf;
-D6-07;Front;Фасад;Płyta wiórowa 18 U119 Jasny Beż;1;197;722;18;195;720;1;1;1;1;D6-07.dxf;
+D6-07;Front;Фасад;Płyta wiórowa 18 U119 Jasny Beż;1;197;722;18;195,4;720,4;0,8;0,8;0,8;0,8;D6-07.dxf;
 G1-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;0,8;;0,8;0,8;G1-01.dxf;
 G1-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;;0,8;0,8;0,8;G1-02.dxf;
 G1-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;764;318;18;764;317,2;;;0,8;;G1-03.dxf;
 G1-04;Wieniec górny;Крышка;Płyta wiórowa 18 biała 0101 PE;1;764;318;18;764;317,2;;;0,8;;G1-04.dxf;
 G1-05;Plecy;Задняя стенка;HDF 3 biała;1;796;986;3;796;986;;;;;G1-05.dxf;
-G1-06;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;397;1003;18;395;1001;1;1;1;1;G1-06.dxf;
-G1-07;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;397;1003;18;395;1001;1;1;1;1;G1-07.dxf;
+G1-06;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;397;1003;18;395,4;1001,4;0,8;0,8;0,8;0,8;G1-06.dxf;
+G1-07;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;397;1003;18;395,4;1001,4;0,8;0,8;0,8;0,8;G1-07.dxf;
 G1-08;Półka ruchoma;Полка съёмная;Płyta wiórowa 18 biała 0101 PE;2;762;298;18;762;297,2;;;0,8;;G1-08.dxf;
 G2-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;0,8;;0,8;0,8;G2-01.dxf;
 G2-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;;0,8;0,8;0,8;G2-02.dxf;
 G2-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;564;318;18;564;317,2;;;0,8;;G2-03.dxf;
 G2-04;Wieniec górny;Крышка;Płyta wiórowa 18 biała 0101 PE;1;564;318;18;564;317,2;;;0,8;;G2-04.dxf;
 G2-05;Plecy;Задняя стенка;HDF 3 biała;1;596;986;3;596;986;;;;;G2-05.dxf;
-G2-06;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295;1001;1;1;1;1;G2-06.dxf;
-G2-07;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295;1001;1;1;1;1;G2-07.dxf;
+G2-06;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295,4;1001,4;0,8;0,8;0,8;0,8;G2-06.dxf;
+G2-07;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295,4;1001,4;0,8;0,8;0,8;0,8;G2-07.dxf;
 G2-08;Półka ruchoma;Полка съёмная;Płyta wiórowa 18 biała 0101 PE;1;562;298;18;562;297,2;;;0,8;;G2-08.dxf;pod nią ociekacz 600, mocować według jego szablonu
 G3-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;0,8;;0,8;0,8;G3-01.dxf;
 G3-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;;0,8;0,8;0,8;G3-02.dxf;
@@ -90,22 +90,22 @@ G4-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;318;990;
 G4-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;564;318;18;564;317,2;;;0,8;;G4-03.dxf;
 G4-04;Wieniec górny;Крышка;Płyta wiórowa 18 biała 0101 PE;1;564;318;18;564;317,2;;;0,8;;G4-04.dxf;
 G4-05;Plecy;Задняя стенка;HDF 3 biała;1;596;986;3;596;986;;;;;G4-05.dxf;
-G4-06;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295;1001;1;1;1;1;G4-06.dxf;
-G4-07;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295;1001;1;1;1;1;G4-07.dxf;
+G4-06;Front lewy;Фасад левый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295,4;1001,4;0,8;0,8;0,8;0,8;G4-06.dxf;
+G4-07;Front prawy;Фасад правый;Płyta wiórowa 18 U119 Jasny Beż;1;297;1003;18;295,4;1001,4;0,8;0,8;0,8;0,8;G4-07.dxf;
 G4-08;Półka ruchoma;Полка съёмная;Płyta wiórowa 18 biała 0101 PE;1;562;308;18;562;307,2;;;0,8;;G4-08.dxf;
 G5-01;Bok lewy;Бок левый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;0,8;;0,8;0,8;G5-01.dxf;
 G5-02;Bok prawy;Бок правый;Płyta wiórowa 18 biała 0101 PE;1;318;990;18;317,2;988,4;;0,8;0,8;0,8;G5-02.dxf;
 G5-03;Wieniec dolny;Дно;Płyta wiórowa 18 biała 0101 PE;1;164;318;18;164;317,2;;;0,8;;G5-03.dxf;
 G5-04;Wieniec górny;Крышка;Płyta wiórowa 18 biała 0101 PE;1;164;318;18;164;317,2;;;0,8;;G5-04.dxf;
 G5-05;Plecy;Задняя стенка;HDF 3 biała;1;196;986;3;196;986;;;;;G5-05.dxf;
-G5-06;Front;Фасад;Płyta wiórowa 18 U119 Jasny Beż;1;197;1003;18;195;1001;1;1;1;1;G5-06.dxf;
+G5-06;Front;Фасад;Płyta wiórowa 18 U119 Jasny Beż;1;197;1003;18;195,4;1001,4;0,8;0,8;0,8;0,8;G5-06.dxf;
 G5-07;Półka ruchoma;Полка съёмная;Płyta wiórowa 18 biała 0101 PE;2;162;298;18;162;297,2;;;0,8;;G5-07.dxf;
-X-01;Blenda dolna przy ścianie;Добор нижний к стене;Płyta wiórowa 18 U119 Jasny Beż;1;80;722;18;79;720;1;;1;1;X-01.dxf;dociąć na miejscu, w projekcie 52
-X-02;Blenda górna przy ścianie;Добор верхний к стене;Płyta wiórowa 18 U119 Jasny Beż;1;80;1003;18;79;1001;1;;1;1;X-02.dxf;dociąć na miejscu, w projekcie 52
-X-03;Cokół pod lodówką;Цоколь под холодильником;Płyta wiórowa 18 U119 Jasny Beż;1;597;117;18;597;115;;;1;1;X-03.dxf;
-X-04;Cokół pod zmywarką;Цоколь под посудомойкой;Płyta wiórowa 18 U119 Jasny Beż;1;597;117;18;597;115;;;1;1;X-04.dxf;"zdejmowany; z tyłu zebrać 8 mm albo użyć płyty 10 mm"
-X-05;Cokół długi;Цоколь длинный;Płyta wiórowa 18 U119 Jasny Beż;1;2455;117;18;2455;115;;;1;1;X-05.dxf;
-X-06;Listwa sufitowa nad lodówką;Планка потолочная над холодильником;Płyta wiórowa 18 U119 Jasny Beż;1;597;60;18;597;59;;;1;;X-06.dxf;dociąć na miejscu do 40, wyciąć kratkę wentylacyjną
-X-07;Listwa sufitowa 1;Планка потолочная 1;Płyta wiórowa 18 U119 Jasny Beż;1;1400;60;18;1400;59;;;1;;X-07.dxf;dociąć na miejscu do 40
-X-08;Listwa sufitowa 2;Планка потолочная 2;Płyta wiórowa 18 U119 Jasny Beż;1;1655;60;18;1655;59;;;1;;X-08.dxf;dociąć na miejscu do 40
+X-01;Blenda dolna przy ścianie;Добор нижний к стене;Płyta wiórowa 18 U119 Jasny Beż;1;80;722;18;79,2;720,4;0,8;;0,8;0,8;X-01.dxf;dociąć na miejscu, w projekcie 52
+X-02;Blenda górna przy ścianie;Добор верхний к стене;Płyta wiórowa 18 U119 Jasny Beż;1;80;1003;18;79,2;1001,4;0,8;;0,8;0,8;X-02.dxf;dociąć na miejscu, w projekcie 52
+X-03;Cokół pod lodówką;Цоколь под холодильником;Płyta wiórowa 18 U119 Jasny Beż;1;597;117;18;597;115,4;;;0,8;0,8;X-03.dxf;
+X-04;Cokół pod zmywarką;Цоколь под посудомойкой;Płyta wiórowa 18 U119 Jasny Beż;1;597;117;18;597;115,4;;;0,8;0,8;X-04.dxf;"zdejmowany; płyta 10 mm albo z tyłu zebrać 8 mm (VIYAR nie frezuje)"
+X-05;Cokół długi;Цоколь длинный;Płyta wiórowa 18 U119 Jasny Beż;1;2455;117;18;2455;115,4;;;0,8;0,8;X-05.dxf;
+X-06;Listwa sufitowa nad lodówką;Планка потолочная над холодильником;Płyta wiórowa 18 U119 Jasny Beż;1;597;60;18;597;59,2;;;0,8;;X-06.dxf;dociąć na miejscu do 40, wyciąć kratkę wentylacyjną
+X-07;Listwa sufitowa 1;Планка потолочная 1;Płyta wiórowa 18 U119 Jasny Beż;1;1400;60;18;1400;59,2;;;0,8;;X-07.dxf;dociąć na miejscu do 40
+X-08;Listwa sufitowa 2;Планка потолочная 2;Płyta wiórowa 18 U119 Jasny Beż;1;1655;60;18;1655;59,2;;;0,8;;X-08.dxf;dociąć na miejscu do 40
 X-09;Blat;Столешница;Blat Egger F186, 38 mm;1;3055;600;38;3055;600;;;x;;X-09.dxf;
