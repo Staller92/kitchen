@@ -1,0 +1,5 @@
+ezdxf>=1.4
+numpy
+opencv-python-headless
+# только для рендера:
+# bpy>=5.0
