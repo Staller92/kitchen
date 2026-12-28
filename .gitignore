@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.so
+examples/*/out/
+render/*.png
+render/*.jpg
+private/
